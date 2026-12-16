@@ -1,0 +1,5 @@
+Lab Credentials & Setup
+App URL: http://localhost:8000/index.html
+Standard Customer: alice / password123 (User ID: 1)
+Admin Account: admin / admin123 (User ID: 2)
+Start Server: Run php -S localhost:8000 in your project folder.
